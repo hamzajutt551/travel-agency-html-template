@@ -1,0 +1,334 @@
+
+
+/*** Service ***/
+.service-item {
+    box-shadow: 0 0 45px rgba(0, 0, 0, .08);
+    transition: .5s;
+    border: 2px solid #FF914D; /* Soft Orange Border */
+    border-radius: 10px;
+}
+
+.service-item:hover {
+    background: #FF914D; /* Soft Orange */
+}
+
+.service-item * {
+    transition: .5s;
+}
+
+.service-item:hover * {
+    color: #FFFFFF !important;
+}
+
+
+/*** Destination ***/
+.destination img {
+    transition: .5s;
+    border-radius: 10px;
+    border: 3px solid #FF914D; /* Soft Orange Border */
+}
+
+.destination a:hover img {
+    transform: scale(1.1);
+    border-color: #FF6F3C; /* Darker Soft Orange on hover */
+}
+
+/*** Package ***/
+.package-item {
+    box-shadow: 0 0 45px rgba(0, 0, 0, .08);
+    border: 2px solid #FF914D; /* Soft Orange Border */
+    border-radius: 10px;
+}
+
+.package-item img {
+    transition: .5s;
+    border-radius: 10px;
+}
+
+.package-item:hover img {
+    transform: scale(1.1);
+    border-color: #FF6F3C; /* Darker Soft Orange on hover */
+}
+
+
+/*** Booking ***/
+.booking {
+    background: linear-gradient(rgb(64, 48, 37), rgba(188, 133, 114, 0.7)), 
+                url(../img/booking.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*** Process Section - Soft Orange Theme ***/
+.section-title.text-primary,
+.text-primary {
+    color: #FF914D !important; /* Soft Orange */
+}
+
+/*** Steps Icons Circle Background & Border Color ***/
+.bg-primary {
+    background-color: #FF914D !important; /* Soft Orange Background */
+}
+
+.border-primary {
+    border-color: #FF914D !important; /* Soft Orange Border */
+}
+
+/*** Horizontal Line Soft Orange ***/
+hr.bg-primary {
+    background-color: #FF914D !important; /* Soft Orange Lines */
+}
+
+
+
+/*** Team ***/
+.team-item {
+    box-shadow: 0 0 45px rgba(0, 0, 0, .08);
+    border: 2px solid #FF914D; /* Soft Orange Border */
+    border-radius: 10px;
+}
+
+.team-item img {
+    transition: .5s;
+    border-radius: 10px;
+}
+
+.team-item:hover img {
+    transform: scale(1.1);
+    border-color: #FF6F3C; /* Darker Soft Orange on hover */
+}
+
+.team-item .btn {
+    background: #FFFFFF;
+    color: #FF914D; /* Soft Orange */
+    border-radius: 20px;
+    border-bottom: 2px solid #FF914D; /* Soft Orange */
+    transition: .5s;
+}
+
+.team-item .btn:hover {
+    background: #FF914D; /* Soft Orange */
+    color: #FFFFFF;
+    border-bottom: 2px solid #FF6F3C; /* Darker Soft Orange */
+}
+
+
+/*** Testimonial ***/
+.testimonial-carousel::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to right, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+    z-index: 1;
+}
+
+.testimonial-carousel::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to left, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+    z-index: 1;
+}
+
+.testimonial-carousel .owl-item .testimonial-item,
+.testimonial-carousel .owl-item.center .testimonial-item * {
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-item.center .testimonial-item {
+    background: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+.testimonial-carousel .owl-item.center .testimonial-item * {
+    color: #FFFFFF !important;
+}
+
+.testimonial-carousel .owl-dots {
+    margin-top: 24px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.testimonial-carousel .owl-dot {
+    position: relative;
+    display: inline-block;
+    margin: 0 5px;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #CCCCCC;
+    border-radius: 15px;
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-dot.active {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+/*** Footer ***/
+.footer {
+    background: #1E1E1E; /* Dark Gray Background for better contrast */
+    padding: 40px 0;
+}
+
+.footer .btn.btn-social {
+    margin-right: 5px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FF914D; /* Soft Orange */
+    font-weight: normal;
+    border: 2px solid #FF914D;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+.footer .btn.btn-social:hover {
+    background: #FFFFFF; /* Soft Orange */
+    color:  #FF914D;
+}
+
+.footer .btn.btn-link {
+    display: block;
+    margin-bottom: 5px;
+    padding: 0;
+    text-align: left;
+    color: #FF914D; /* Soft Orange */
+    font-size: 15px;
+    font-weight: normal;
+    text-transform: capitalize;
+    transition: .3s;
+}
+
+.footer .btn.btn-link::before {
+    position: relative;
+    content: "\f105";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.footer .btn.btn-link:hover {
+    letter-spacing: 1px;
+    color: #FF6F3C; /* Darker Soft Orange */
+    box-shadow: none;
+}
+
+.footer .copyright {
+    padding: 25px 0;
+    font-size: 15px;
+    border-top: 1px solid rgba(255, 145, 77, .3); /* Soft Orange Border */
+    text-align: center;
+    color: #FF914D; /* Soft Orange */
+}
+
+.footer .copyright a {
+    color: #FF914D; /* Soft Orange */
+    text-decoration: none;
+    transition: .3s;
+}
+
+.footer .copyright a:hover {
+    color: #FF6F3C; /* Darker Soft Orange */
+}
+
+.footer .footer-menu a {
+    margin-right: 15px;
+    padding-right: 15px;
+    border-right: 1px solid rgba(255, 145, 77, .3); /* Soft Orange Border */
+    color: #FF914D; /* Soft Orange */
+    transition: .3s;
+}
+
+.footer .footer-menu a:last-child {
+    margin-right: 0;
+    padding-right: 0;
+    border-right: none;
+}
+
+.footer .footer-menu a:hover {
+    color: #FF6F3C; /* Darker Soft Orange */
+}
+
+
+
+@media (max-width: 991.98px) {
+    .sticky-top.navbar-light {
+        position: relative;
+        background: #FFFFFF;
+    }
+
+    .navbar-light .navbar-collapse {
+        margin-top: 15px;
+        border-top: 1px solid #DDDDDD;
+    }
+
+    .navbar-light .navbar-nav .nav-link,
+    .sticky-top.navbar-light .navbar-nav .nav-link {
+        padding: 10px 0;
+        margin-left: 0;
+        color: var(--dark) !important;
+    }
+
+    .navbar-light .navbar-brand img {
+        max-height: 45px;
+    }
+     .testimonial-carousel::before,
+    .testimonial-carousel::after {
+        width: 200px;
+    }
+}
+
+@media (min-width: 992px) {
+    .navbar-light {
+        position: absolute;
+        width: 100%;
+        top: 0;
+        left: 0;
+        border-bottom: 1px solid rgba(256, 256, 256, .1);
+        z-index: 999;
+    }
+    
+    .sticky-top.navbar-light {
+        position: fixed;
+        background: #FFFFFF;
+    }
+
+    .navbar-light .navbar-nav .nav-link::before {
+        position: absolute;
+        content: "";
+        width: 0;
+        height: 2px;
+        bottom: -1px;
+        left: 50%;
+        background: var(--primary);
+        transition: .5s;
+    }
+
+    .navbar-light .navbar-nav .nav-link:hover::before,
+    .navbar-light .navbar-nav .nav-link.active::before {
+        width: calc(100% - 2px);
+        left: 1px;
+    }
+
+    .navbar-light .navbar-nav .nav-link.nav-contact::before {
+        display: none;
+    }
+     .testimonial-carousel::before,
+    .testimonial-carousel::after {
+        width: 300px;
+    }
+    
+}
+
